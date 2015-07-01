@@ -9,5 +9,6 @@ Logs files are located in */var/log/* Current log file is named *WORM.log* and o
 
 You can edit/parse this log files using your favorite text editor:
 > tail WORM.log
+
 # Submit a bug
 If you are experiencing an issue, I will appreciate if you could submit a bug providing log files, and describing me how to reproduce this issue.
