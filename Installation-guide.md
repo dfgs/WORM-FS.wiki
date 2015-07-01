@@ -1,47 +1,37 @@
-This page is intended to help you to install WORM-FS
+**Installation guide**
 ***
 
 # Prerequisites
-In order to install WORM-FS you need the following prerequisistes:
-* gcc compiler installed on your system
+In order to install WORM-FS you need the following prerequisistes:  
+
+* gcc compiler installed on your system  
 * FUSE headers files
 
-On centos you can install this prerequisites using the following commands:
-
-
->sudo yum install gcc
-
-
+On centos you can install this prerequisites using the following commands:  
+>sudo yum install gcc  
 >sudo yum install fuse-devel
 
 # Download source code
-
 You can download [zip file](https://github.com/dfgs/WORM-FS/archive/master.zip) from git hub, or clone local repository on your computer using command above:
-
-> cd ~
-
-> git clone https://github.com/dfgs/WORM-FS.git
+> cd ~  
+> git clone https://github.com/dfgs/WORM-FS.git  
 
 Once the source files are downloaded, you can proceed to the compilation steps...
 
 # Compilation
-
 From command line, navigate to the source file location:
 
 > cd ~/WORM-FS
 
 Compile and install core program:
 
-> make
-
+> make  
 > sudo make install
 
 Compile and install utilities:
 
-> cd utils
-
-> make
-
+> cd utils  
+> make  
 > make install
 
 If everything compiled fine, you can proceed to [configuration steps](https://github.com/dfgs/WORM-FS/wiki/Configuration-guide)
