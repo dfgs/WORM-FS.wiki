@@ -39,5 +39,9 @@ Compile and install core program:
 Compile and install utilities:
 
 > cd utils
+
 > make
+
 > make install
+
+If everything compiled fine, you can proceed to configuration steps
