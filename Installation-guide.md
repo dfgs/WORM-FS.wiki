@@ -44,4 +44,4 @@ Compile and install utilities:
 
 > make install
 
-If everything compiled fine, you can proceed to configuration steps
+If everything compiled fine, you can proceed to [configuration steps](https://github.com/dfgs/WORM-FS/wiki/Configuration-guide)
