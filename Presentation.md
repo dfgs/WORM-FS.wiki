@@ -6,7 +6,7 @@ WORM-FS is WORM (Write Once Read Many) compliant file system. Once a file is cre
 
 # How it works ?
 WORM-FS uses linux FUSE (File System in User Space). It uses existing hardware storage space in order to store files, and act as a gateway to the user.
-WORM repository can be exposed to users threw any file service such FTP or SAMBA.
+WORM repository can be exposed to users through any file service such FTP or SAMBA.
 WORM-FS can be used locally as well.
 
 ![WORM-FS diagram](https://github.com/dfgs/WORM-FS/wiki/WORMFS.png) 
