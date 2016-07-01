@@ -24,9 +24,17 @@ Log parameters are defined in section *[Logs]* and are explained below:
 * **MaxAuditFileLines=1000**: Number of line in one audit file. Audit file is rotated when this limit is reached. Increasing this value will produce larger audit files.
 * **WriteAuditFiles=0**: If you set 1 to this value, all operations on WORM-FS will be logged in audit files (*/var/log/WORM-Audit**).
 
-  
+
+## Lock mechanism
+You can choose lock mechanism in this section:  
+
+* **AutoLock=0**: If you set 1 to this value, files will be auto locked.
+* **LockDelay=3**: Only used if AutoLock is 1. After a new file is closed, or a directory is created, it will not be locked until n seconds. This option allows users to update some file attributes before it is locked. 
+
+
+
 ## Retention rules
-You can create retention rules in section *[Retention]*. Retention rule syntax is:
+You can create retention rules in section *[Retention]*. They are used only is AutoLock option is equal to 1. Retention rule syntax is:
 > Regex=retention in days
 
 For instance, rule below defines retention period of 1 day for files with *.WAV* extension

@@ -25,10 +25,14 @@ From command line, navigate to the source file location:
 
 Compile and install core program:
 
+> aclocal  
+> autoconf  
+> automake --add-missing  
+> ./configure  
 > make  
 > sudo make install
 
-Compile and install utilities:
+Optional: compile and install utilities:
 
 > cd utils  
 > make  
